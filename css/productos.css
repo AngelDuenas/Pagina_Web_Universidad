@@ -1,0 +1,121 @@
+.card-producto { 
+    border: 1px solid #EFEAE4; 
+    border-radius: 16px; 
+    overflow: hidden; 
+    transition: all 0.3s ease; 
+}
+
+.card-producto:hover { 
+    transform: translateY(-6px); 
+    box-shadow: 0 15px 35px rgba(74, 63, 58, 0.08) !important; 
+}
+
+.gray-bg { 
+    background-color: #FDFBF7; 
+    height: 220px; 
+    overflow: hidden; 
+}
+
+.img-prod { 
+    height: 100%; 
+    width: 100%;
+    object-fit: cover; 
+    transition: transform 0.3s ease; 
+}
+
+.card-producto:hover .img-prod { 
+    transform: scale(1.05); 
+}
+
+.badge-stock { 
+    position: absolute; 
+    top: 15px; 
+    left: 15px; 
+    background-color: #C87A53; 
+    color: white; 
+    font-size: 11px; 
+    font-weight: bold; 
+    padding: 4px 10px; 
+    border-radius: 20px; 
+    z-index: 5; 
+}
+
+.btn-outline-terracota { 
+    border: 1px solid #C87A53; 
+    color: #C87A53; 
+    border-radius: 20px; 
+    transition: all 0.2s; 
+}
+
+.btn-outline-terracota:hover { 
+    background-color: #C87A53; 
+    color: white; 
+}
+
+.text-terracota { 
+    color: #C87A53; 
+}
+
+.bateria-icono-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle, #ffffff 0%, #fdfbf7 100%);
+    transition: transform 0.3s ease;
+}
+
+.card-producto:hover .bateria-icono-wrapper {
+    transform: scale(1.1);
+}
+
+@keyframes pulse-energia {
+    0% { opacity: 0.8; transform: scale(1); }
+    50% { opacity: 1; transform: scale(1.03); }
+    100% { opacity: 0.8; transform: scale(1); }
+}
+
+.animate-pulse {
+    animation: pulse-energia 3s infinite ease-in-out;
+}
+
+.container.my-5.py-4 {
+    display: block !important;
+    clear: both !important;
+    margin-bottom: 80px !important; 
+}
+
+.row.g-4 {
+    clear: both;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.marquesina-superior {
+    background-color: #2B2522;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 500;
+    padding: 8px 0;
+    overflow: hidden;
+    position: relative;
+    width: 100%;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.marquesina-contenido {
+    display: flex;
+    width: max-content;
+    animation: moverMarquesina 25s linear infinite;
+}
+
+.marquesina-contenido span {
+    padding-right: 50px;
+    letter-spacing: 0.5px;
+}
+
+@keyframes moverMarquesina {
+    0% { transform: translate3d(0, 0, 0); }
+    100% { transform: translate3d(-50%, 0, 0); }
+}

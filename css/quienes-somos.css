@@ -1,0 +1,60 @@
+.foto-alumno {
+    height: 400px; 
+    width: 100%;
+    object-fit: cover; 
+    object-position: center;
+    border-radius: 20px; 
+    border: 1px solid #EFEAE4;
+    background-color: white;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.foto-alumno:hover {
+    transform: scale(1.02);
+    box-shadow: 0 15px 30px rgba(200, 122, 83, 0.15) !important;
+}
+
+.text-terracota {
+    color: #C87A53 !important;
+}
+
+.border-terracota {
+    border-color: #C87A53 !important;
+}
+
+.badge-rol {
+    background-color: var(--terracota);
+    color: white;
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.marquesina-superior {
+    background-color: #2B2522;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 500;
+    padding: 8px 0;
+    overflow: hidden;
+    position: relative;
+    width: 100%;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.marquesina-contenido {
+    display: flex;
+    width: max-content;
+    animation: moverMarquesina 25s linear infinite;
+}
+
+.marquesina-contenido span {
+    padding-right: 50px;
+    letter-spacing: 0.5px;
+}
+
+@keyframes moverMarquesina {
+    0% { transform: translate3d(0, 0, 0); }
+    100% { transform: translate3d(-50%, 0, 0); }
+}

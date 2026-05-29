@@ -1,0 +1,58 @@
+.card-proveedor { 
+    border: 1px solid #EFEAE4; 
+    border-radius: 16px; 
+    transition: all 0.3s ease; 
+}
+
+.card-proveedor:hover { 
+    border-color: #C87A53; 
+    box-shadow: 0 10px 25px rgba(200, 122, 83, 0.05); 
+    transform: translateY(-4px); 
+}
+
+.proveedor-img-container { 
+    height: 160px; 
+    overflow: hidden; 
+    background-color: #FDFBF7; 
+}
+
+.object-cover { 
+    object-fit: cover; 
+}
+
+.text-terracota { 
+    color: #C87A53; 
+}
+
+.x-small { 
+    font-size: 13px; 
+    line-height: 1.5; 
+}
+
+.marquesina-superior {
+    background-color: #2B2522;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 500;
+    padding: 8px 0;
+    overflow: hidden;
+    position: relative;
+    width: 100%;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.marquesina-contenido {
+    display: flex;
+    width: max-content;
+    animation: moverMarquesina 25s linear infinite;
+}
+
+.marquesina-contenido span {
+    padding-right: 50px;
+    letter-spacing: 0.5px;
+}
+
+@keyframes moverMarquesina {
+    0% { transform: translate3d(0, 0, 0); }
+    100% { transform: translate3d(-50%, 0, 0); }
+}

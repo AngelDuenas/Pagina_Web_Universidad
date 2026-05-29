@@ -1,0 +1,133 @@
+.card-contacto {
+    background: #ffffff;
+    border: 1px solid #EFEAE4;
+    border-radius: 20px;
+}
+
+.text-empresa {
+    color: #C87A53;
+    letter-spacing: 1.5px;
+}
+
+.custom-input {
+    border: 1px solid #EFEAE4 !important;
+    border-radius: 12px !important;
+    background-color: #FDFBF7 !important;
+    color: #4A3F3A !important;
+    font-size: 15px !important;
+    transition: all 0.3s ease !important;
+}
+
+.custom-input:focus {
+    border-color: #2B2522 !important;
+    background-color: #ffffff !important;
+    box-shadow: 0 0 0 4px rgba(43, 37, 34, 0.1) !important;
+}
+
+.custom-label {
+    color: #7A6F6A !important;
+    font-size: 14px;
+    padding-left: 15px !important;
+    transition: transform 0.2s ease, color 0.2s ease !important;
+}
+
+.form-floating > .custom-input:focus ~ .custom-label,
+.form-floating > .custom-input:not(:placeholder-shown) ~ .custom-label {
+    color: #2B2522 !important;
+    transform: scale(0.85) translateY(-4px) translateX(2px) !important;
+}
+
+.btn-contacto {
+    background-color: #2B2522;
+    color: #ffffff;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+.btn-contacto:hover {
+    background-color: #4A3F3A;
+    color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(43, 37, 34, 0.2);
+}
+
+.btn-contacto:active {
+    transform: translateY(0);
+}
+
+.marquesina-superior {
+    background-color: #2B2522;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 500;
+    padding: 8px 0;
+    overflow: hidden;
+    position: relative;
+    width: 100%;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.marquesina-contenido {
+    display: flex;
+    width: max-content;
+    animation: moverMarquesina 25s linear infinite;
+}
+
+.marquesina-contenido span {
+    padding-right: 50px;
+    letter-spacing: 0.5px;
+}
+
+@keyframes moverMarquesina {
+    0% { transform: translate3d(0, 0, 0); }
+    100% { transform: translate3d(-50%, 0, 0); }
+}
+
+.icono-contacto-box {
+    background-color: #FDFBF7;
+    border: 1px solid #EFEAE4;
+    border-radius: 12px;
+    padding: 12px;
+    color: #4A3F3A;
+    transition: all 0.3s ease;
+}
+
+.icono-contacto-box:hover {
+    border-color: #C87A53;
+    color: #C87A53;
+    transform: translateY(-3px);
+}
+
+.icono-contacto-box i {
+    font-size: 20px;
+}
+
+.marquesina-superior {
+    background-color: #2B2522;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 500;
+    padding: 8px 0;
+    overflow: hidden;
+    position: relative;
+    width: 100%;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.marquesina-contenido {
+    display: flex;
+    width: max-content;
+    animation: moverMarquesina 25s linear infinite;
+}
+
+.marquesina-contenido span {
+    padding-right: 50px;
+    letter-spacing: 0.5px;
+}
+
+@keyframes moverMarquesina {
+    0% { transform: translate3d(0, 0, 0); }
+    100% { transform: translate3d(-50%, 0, 0); }
+}

@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MotorLogicGT | Taller Especializado Autos y Motos</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+
+<div id="marquesina-dinamica"></div>
+<div id="navbar-dinamico"></div>
+
+
+<div id="heroCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-touch="true">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="image/imagen-1.jpg" class="d-block w-100" alt="Taller Automotriz">
+      <div class="carousel-caption text-start complete-hero-caption">
+          <h1 class="fw-bold display-4">Mantenimiento Inteligente</h1>
+          <p class="fs-5 opacity-90">Líderes en diagnóstico por computadora y mecánica general para autos y motos en Guatemala.</p>
+          <a href="#agendar-cita" class="btn btn-hero px-4 py-2 fw-bold mt-2">Agendar Revisión</a>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="image/imagen-2.jpg" class="d-block w-100" alt="Mecánica de Motos">
+      <div class="carousel-caption text-start complete-hero-caption">
+          <h1 class="fw-bold display-4">Soluciones en Dos y Cuatro Ruedas</h1>
+          <p class="fs-5 opacity-90">Inyección electrónica, overhaul y servicios preventivos garantizados.</p>
+          <a href="servicios.html" class="btn btn-hero px-4 py-2 fw-bold mt-2">Ver Servicios</a>
+      </div>
+    </div>
+  </div>
+  
+  <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Anterior</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Siguiente</span>
+  </button>
+</div>
+
+<!-- Servicios -->
+<div id="servicios" class="container my-5 pt-4">
+    <h2 class="text-center mb-2 fw-bold">Nuestros Servicios Especializados</h2>
+    <p class="text-center text-muted mb-5">Soluciones mecánicas y electrónicas profesionales con altos estándares de calidad</p>
+    <div class="row">
+        <div class="col-md-4 mb-4">
+            <div class="card h-100 text-center card-dinamica">
+                <div class="card-body position-relative">
+                    <div class="badge-icono"><i class="bi bi-cpu"></i></div>
+                    <h5 class="card-title mt-4 fw-bold">Diagnóstico Avanzado</h5>
+                    <p class="card-text text-muted">Escaneo electrónico multimarcas para carros y motos, borrado de códigos de error y detección precisa.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-4">
+            <div class="card h-100 text-center card-dinamica">
+                <div class="card-body position-relative">
+                    <div class="badge-icono"><i class="bi bi-wrench-adjustable"></i></div>
+                    <h5 class="card-title mt-4 fw-bold">Mantenimiento Completo</h5>
+                    <p class="card-text text-muted">Cambio de aceite de motor y cajas, servicio integral de frenos, fluidos y revisiones preventivas.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-4">
+            <div class="card h-100 text-center card-dinamica">
+                <div class="card-body position-relative">
+                    <div class="badge-icono"><i class="bi bi-shield-shaded"></i></div>
+                    <h5 class="card-title mt-4 fw-bold">Mecánica de Precisión</h5>
+                    <p class="card-text text-muted">Overhaul completo de motores, afinación, limpieza de sistemas de inyección y reparación de transmisiones.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Slider Infinito de Logos -->
+<div class="marcas-slider-container my-5 py-4 border-top border-bottom">
+    <div class="marcas-track" id="marcasTrack">
+        <img src="image/logo-toyota.png" alt="Toyota" class="marca-logo">
+        <img src="image/logo-honda.png" alt="Honda" class="marca-logo">
+        <img src="image/logo-mazda.png" alt="Mazda" class="marca-logo">
+        <img src="image/logo-yamaha.png" alt="Yamaha" class="marca-logo">
+        <img src="image/logo-suzuki.png" alt="Suzuki" class="marca-logo">
+        <img src="image/logo-kawasaki.png" alt="Kawasaki" class="marca-logo">
+        <img src="image/logo-toyota.png" alt="Toyota" class="marca-logo">
+        <img src="image/logo-honda.png" alt="Honda" class="marca-logo">
+        <img src="image/logo-mazda.png" alt="Mazda" class="marca-logo">
+        <img src="image/logo-yamaha.png" alt="Yamaha" class="marca-logo">
+        <img src="image/logo-suzuki.png" alt="Suzuki" class="marca-logo">
+        <img src="image/logo-kawasaki.png" alt="Kawasaki" class="marca-logo">
+    </div>
+</div>
+
+<!-- ¿Por qué nosotros? -->
+<div id="nosotros" class="porque-elegirnos">
+    <div class="container">
+        <h2 class="fw-bold text-center">¿Por qué confiar en MotorLogicGT?</h2>
+        <div class="row g-4 mt-2">
+            <div class="col-md-3">
+                <div class="card-porque">
+                    <div class="fs-2 text-terracota mb-2"><i class="bi bi-award"></i></div>
+                    <p class="fw-bold mb-1">10+ años</p>
+                    <small class="text-muted d-block">de experiencia en el mercado automotriz</small>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card-porque">
+                    <div class="fs-2 text-terracota mb-2"><i class="bi bi-car-front"></i></div>
+                    <p class="fw-bold mb-1">Multimarca</p>
+                    <small class="text-muted d-block">Especialistas certificados en autos y motos</small>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card-porque">
+                    <div class="fs-2 text-terracota mb-2"><i class="bi bi-patch-check"></i></div>
+                    <p class="fw-bold mb-1">Garantía</p>
+                    <small class="text-muted d-block">en repuestos y mano de obra respaldada</small>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card-porque">
+                    <div class="fs-2 text-terracota mb-2"><i class="bi bi-star"></i></div>
+                    <p class="fw-bold mb-1">4.9/5</p>
+                    <small class="text-muted d-block">calificación de transparencia por clientes</small>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- 🚀 SECCIÓN TOTALMENTE REDISEÑADA: Tu Experiencia en el Taller (Dinamismo Premium) -->
+<div id="proceso" class="experiencia-seccion py-5">
+    <div class="container my-4">
+        <h2 class="text-center mb-2 fw-bold">Tu Experiencia en el Taller</h2>
+        <p class="text-center text-muted mb-5">Un proceso claro y transparente diseñado para tu comodidad</p>
+        <div class="row g-4">
+            <div class="col-md-4 col-proceso">
+                <div class="card-proceso-nuevo">
+                    <div class="numero-flotante">01</div>
+                    <div class="icon-shape"><i class="bi bi-calendar2-check-fill"></i></div>
+                    <h5 class="fw-bold text-dark mb-2">Reserva Fácil</h5>
+                    <p class="text-muted small mb-0">Elige tu servicio e indica el día desde nuestra plataforma web en menos de un minuto.</p>
+                </div>
+            </div>
+            <div class="col-md-4 col-proceso">
+                <div class="card-proceso-nuevo">
+                    <div class="numero-flotante">02</div>
+                    <div class="icon-shape"><i class="bi bi-file-earmark-spreadsheet-fill"></i></div>
+                    <h5 class="fw-bold text-dark mb-2">Cotización Digital</h5>
+                    <p class="text-muted small mb-0">Recibes el diagnóstico detallado con los precios de repuestos directo en tu pantalla antes de autorizar.</p>
+                </div>
+            </div>
+            <div class="col-md-4 col-proceso">
+                <div class="card-proceso-nuevo">
+                    <div class="numero-flotante">03</div>
+                    <div class="icon-shape"><i class="bi bi-shield-fill-check"></i></div>
+                    <h5 class="fw-bold text-dark mb-2">Entrega Segura</h5>
+                    <p class="text-muted small mb-0">Retiras tu vehículo inspeccionado con garantía física sobre los trabajos realizados.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Testimonios Premium -->
+<div id="testimonios" class="container my-5 py-3">
+    <h2 class="text-center mb-2 fw-bold">Opiniones Reales de Conductores</h2>
+    <p class="text-center text-muted small mb-5">Conductores que confían el cuidado de sus vehículos en nosotros</p>
+    <div class="row g-4">
+        <div class="col-md-6">
+            <div class="card-testimonio p-4 h-100">
+                <div class="text-warning small mb-3"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                <p class="text-muted small lh-base mb-4">"Excelente servicio en Zona 10. Llevé mi SUV por un fallo eléctrico complejo que en otros lados no encontraban."</p>
+                <div class="d-flex align-items-center">
+                    <div class="avatar-user me-3">CM</div>
+                    <div>
+                        <h6 class="fw-bold m-0 small text-dark">Carlos Mendoza</h6>
+                        <small class="text-muted style-subtle">Propietario de Camioneta SUV</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="card-testimonio p-4 h-100">
+                <div class="text-warning small mb-3"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                <p class="text-muted small lh-base mb-4">"El único taller donde realmente entienden la inyección electrónica para motos de alta cilindrada. Muy ordenados."</p>
+                <div class="d-flex align-items-center">
+                    <div class="avatar-user me-3">SA</div>
+                    <div>
+                        <h6 class="fw-bold m-0 small text-dark">Sofía Alvarado</h6>
+                        <small class="text-muted style-subtle">Motociclista - Alta Cilindrada</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Instalaciones -->
+<div class="container my-5">
+    <div class="bg-white border rounded-4 shadow-sm p-5">
+        <div class="row align-items-center g-4">
+            <div class="col-lg-5">
+                <span class="text-uppercase tracking-wider text-terracota small fw-bold d-block mb-2">Estándar MotorLogic</span>
+                <h3 class="fw-bold mb-3">Pensamos en tu Tranquilidad</h3>
+                <p class="text-muted small">No somos un taller convencional. Diseñamos nuestras instalaciones pensando enteramente en tu confort.</p>
+            </div>
+            <div class="col-lg-7">
+                <div class="row g-4">
+                    <div class="col-sm-6"><div class="d-flex align-items-start"><div class="text-terracota fs-3 me-3"><i class="bi bi-wifi"></i></div><div><h6 class="fw-bold mb-1 small">Zona VIP</h6><p class="text-muted small mb-0">Espacio climatizado con Wi-Fi de alta velocidad.</p></div></div></div>
+                    <div class="col-sm-6"><div class="d-flex align-items-start"><div class="text-terracota fs-3 me-3"><i class="bi bi-camera-video-fill"></i></div><div><h6 class="fw-bold mb-1 small">Monitoreo Seguro</h6><p class="text-muted small mb-0">Circuito cerrado de cámaras de seguridad.</p></div></div></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Sección de Citas -->
+<div id="agendar-cita" class="container my-5">
+    <div class="contacto-fresco p-5 text-center text-white rounded-4 shadow">
+        <h3 class="fw-bold mb-3">¿Listo para programar tu revisión?</h3>
+        <a href="contactenos.html" class="btn btn-citas-fresco py-3 px-5 fw-bold shadow-sm"><i class="bi bi-calendar-check me-2"></i> Ir al Sistema de Citas</a>
+    </div>
+</div>
+
+<!-- Se carga automáticamente desde footer.html -->
+<div id="footer-dinamico"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/index.js"></script>
+</body>
+</html>

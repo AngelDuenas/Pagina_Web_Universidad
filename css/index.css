@@ -1,0 +1,287 @@
+/* ==========================================================================
+   ESTILOS EXCLUSIVOS DE INICIO: css/index.css
+   ========================================================================== */
+
+/* --- TAMAÑO REAL DEL CARRUSEL --- */
+.carousel { 
+    width: 100%; 
+    height: 435px; /* Recupera el tamaño de antes */
+}
+.carousel-inner, .carousel-item { 
+    height: 100%; 
+}
+.carousel-item img { 
+    width: 100%; 
+    height: 100%; 
+    object-fit: cover; 
+    filter: brightness(55%); /* Regresa el contraste oscuro para leer bien el texto */
+}
+.complete-hero-caption { 
+    bottom: 25%; 
+    padding-left: 5%; 
+    max-width: 700px; 
+}
+.btn-hero { 
+    background-color: #C87A53; 
+    color: white; 
+    border: 2px solid white; 
+    border-radius: 30px; 
+    transition: all 0.3s; 
+}
+.btn-hero:hover { 
+    background-color: white; 
+    color: #C87A53; 
+}
+
+/* --- SERVICIOS --- */
+.card-dinamica { 
+    border: 1px solid #EFEAE4; 
+    border-radius: 16px; 
+    background: white;
+    transition: transform 0.3s;
+}
+.card-dinamica:hover { 
+    transform: translateY(-5px); 
+    border-color: #C87A53; 
+}
+.badge-icono { 
+    width: 50px; height: 50px; 
+    background: #FDFBF7; color: #C87A53; 
+    border-radius: 50%; display: flex; 
+    align-items: center; justify-content: center; 
+    font-size: 20px; margin: 10px auto; 
+    border: 1px solid #EFEAE4; 
+}
+
+/* --- SLIDER DE MARCAS INFINITO ORIGINAL (REPARADO Y LIMPIO) --- */
+.marcas-slider-container { 
+    overflow: hidden; 
+    background: white; 
+    white-space: nowrap; 
+    position: relative;
+    width: 100%;
+}
+
+.marcas-track { 
+    display: inline-flex; /* Permite que respete el ancho real de los elementos */
+    gap: 80px; /* Espaciado amplio y elegante entre cada marca */
+    animation: scrollLogos 25s linear infinite; 
+}
+
+.marca-logo { 
+    height: 45px; 
+    width: 140px; /* Evita que las imágenes se colapsen en pantallas chicas */
+    display: inline-block;
+    object-fit: contain;
+    filter: grayscale(100%); 
+    opacity: 0.5; 
+    transition: all 0.3s ease;
+}
+
+.marca-logo:hover {
+    filter: grayscale(0%);
+    opacity: 1;
+}
+
+/* Cálculo matemático exacto para evitar saltos o vacíos con 12 imágenes */
+@keyframes scrollLogos {
+    0% { 
+        transform: translateX(0); 
+    }
+    100% { 
+        transform: translateX(calc(-50% - 40px)); 
+    }
+}
+
+/* --- ANIMACIONES AVANZADAS PARA LAS CARDS DE CONFIANZA --- */
+.porque-elegirnos { 
+    background-color: #F5EFE9; 
+    padding: 60px 0; 
+}
+
+.card-porque { 
+    text-align: center; 
+    background: white; 
+    padding: 25px; 
+    border-radius: 16px; 
+    border: 1px solid #EFEAE4; 
+    height: 100%;
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+    transition: transform 0.4s cubic-bezier(0.165, 0.84, 0.44, 1), 
+                box-shadow 0.4s cubic-bezier(0.165, 0.84, 0.44, 1), 
+                border-color 0.3s ease;
+}
+
+.card-porque:hover {
+    transform: translateY(-8px);
+    border-color: #C87A53;
+    box-shadow: 0 15px 35px rgba(74, 63, 58, 0.12);
+}
+
+.card-porque .fs-2 {
+    transition: transform 0.5s ease;
+    display: inline-block; 
+}
+
+.card-porque:hover .fs-2 {
+    transform: scale(1.15) rotate(8deg); 
+}
+
+.card-porque::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background-color: #C87A53;
+    transform: scaleX(0);
+    transition: transform 0.3s ease;
+}
+
+.card-porque:hover::after {
+    transform: scaleX(1); 
+}
+
+.text-terracota { 
+    color: #C87A53; 
+}
+
+/* --- SECCIONAL: TU EXPERIENCIA EN EL TALLER (NUEVO DINAMISMO) --- */
+.experiencia-seccion {
+    background: linear-gradient(180deg, #FDFBF7 0%, #F5EFE9 100%);
+    position: relative;
+}
+
+.card-proceso-nuevo {
+    background: white;
+    padding: 35px 30px;
+    border-radius: 20px;
+    border: 1px solid #EFEAE4;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+    box-shadow: 0 4px 15px rgba(74, 63, 58, 0.03);
+    transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.card-proceso-nuevo:hover {
+    transform: translateY(-10px);
+    border-color: #C87A53;
+    box-shadow: 0 20px 40px rgba(200, 122, 83, 0.1);
+}
+
+.numero-flotante {
+    font-size: 70px;
+    font-weight: 900;
+    position: absolute;
+    top: -10px;
+    right: 15px;
+    background: linear-gradient(135deg, rgba(7A,63,58,0.06) 0%, rgba(7A,63,58,0.01) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transition: all 0.4s ease;
+    user-select: none;
+}
+
+.card-proceso-nuevo:hover .numero-flotante {
+    background: linear-gradient(135deg, rgba(200,122,83,0.2) 0%, rgba(200,122,83,0.05) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transform: scale(1.1) translateY(5px);
+}
+
+.icon-shape {
+    width: 65px;
+    height: 65px;
+    background-color: #FDFBF7;
+    color: #C87A53;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    margin-bottom: 25px;
+    border: 1px solid #EFEAE4;
+    transition: all 0.4s ease;
+}
+
+.card-proceso-nuevo:hover .icon-shape {
+    background-color: #C87A53;
+    color: white;
+    border-color: #C87A53;
+    transform: scale(1.1);
+    box-shadow: 0 8px 20px rgba(200, 122, 83, 0.2);
+}
+
+@media (min-width: 768px) {
+    .col-proceso:not(:last-child) .card-proceso-nuevo::before {
+        content: '→';
+        position: absolute;
+        top: 50%;
+        right: -25px;
+        transform: translateY(-50%);
+        font-size: 24px;
+        color: #C87A53;
+        opacity: 0.5;
+        z-index: 10;
+        pointer-events: none;
+    }
+}
+
+/* --- TESTIMONIOS Y CONTACTO --- */
+.card-testimonio { 
+    background: white; 
+    border: 1px solid #EFEAE4; 
+    border-radius: 16px; 
+}
+.avatar-user { 
+    width: 45px; height: 45px; 
+    background: #C87A53; color: white; 
+    border-radius: 50%; display: flex; 
+    align-items: center; justify-content: center; 
+    font-weight: bold; 
+}
+.contacto-fresco { 
+    background: linear-gradient(135deg, #C87A53 0%, #A95F38 100%); 
+}
+.btn-citas-fresco { 
+    background: white; 
+    color: #C87A53; 
+    border-radius: 30px; 
+    transition: all 0.3s;
+}
+.btn-citas-fresco:hover { 
+    background: #4A3F3A; 
+    color: white; 
+}
+
+.marquesina-superior {
+    background-color: #2B2522;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 500;
+    padding: 8px 0;
+    overflow: hidden;
+    position: relative;
+    width: 100%;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.marquesina-contenido {
+    display: flex;
+    width: max-content;
+    animation: moverMarquesina 25s linear infinite;
+}
+
+.marquesina-contenido span {
+    padding-right: 50px;
+    letter-spacing: 0.5px;
+}
+
+@keyframes moverMarquesina {
+    0% { transform: translate3d(0, 0, 0); }
+    100% { transform: translate3d(-50%, 0, 0); }
+}

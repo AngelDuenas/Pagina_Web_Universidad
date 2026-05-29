@@ -1,0 +1,82 @@
+.tarjeta-testimonio {
+    background: white;
+    border: 1px solid var(--gris-borde);
+    border-radius: 16px;
+    transition: border 0.3s;
+}
+
+.tarjeta-testimonio:hover {
+    border-color: var(--terracota);
+}
+
+.foto-perfil {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--terracota);
+}
+
+.badge-verificado {
+    width: 30px;
+    height: 30px;
+    background: var(--crema-fondo);
+    color: var(--terracota);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--gris-borde);
+}
+
+.text-terracota {
+    color: #C87A53;
+}
+
+.italic {
+    font-style: italic;
+}
+
+.btn-circle {
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background-color: #4A3F3A;
+    border: none;
+}
+
+.btn-circle:hover {
+    background-color: #C87A53;
+}
+
+.marquesina-superior {
+    background-color: #2B2522;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 500;
+    padding: 8px 0;
+    overflow: hidden;
+    position: relative;
+    width: 100%;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.marquesina-contenido {
+    display: flex;
+    width: max-content;
+    animation: moverMarquesina 25s linear infinite;
+}
+
+.marquesina-contenido span {
+    padding-right: 50px;
+    letter-spacing: 0.5px;
+}
+
+@keyframes moverMarquesina {
+    0% { transform: translate3d(0, 0, 0); }
+    100% { transform: translate3d(-50%, 0, 0); }
+}
